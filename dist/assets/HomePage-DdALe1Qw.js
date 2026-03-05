@@ -1,0 +1,1 @@
+import{j as e,L as r}from"./index-DFSM5nqU.js";function o(){return e.jsxs("section",{children:[e.jsx("h2",{children:"Welcome"}),e.jsx("p",{children:"Browse products, filter by category, search quickly, and manage your cart."}),e.jsx(r,{to:"/products",className:"btn",children:"Explore Products"})]})}export{o as default};

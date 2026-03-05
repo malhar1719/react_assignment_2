@@ -1,0 +1,1 @@
+import{j as n,L as o}from"./index-DFSM5nqU.js";function s(){return n.jsxs("section",{children:[n.jsx("h2",{children:"404 - Page not found"}),n.jsx(o,{to:"/",className:"btn",children:"Go Home"})]})}export{s as default};
